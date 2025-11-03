@@ -46,7 +46,6 @@ class Fly:
             self.bird.image.clip_composite_draw(int(self.bird.frame) * 182, 168 * self.bird.row, 182, 168, 0, 'h', self.bird.x, self.bird.y, 25, 25)
 
 
-
 class Bird:
     def __init__(self):
         self.x, self.y = 300, 500
