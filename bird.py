@@ -4,12 +4,7 @@ from state_machine import StateMachine
 class Bird:
     def __init__(self):
         self.image = load_image('bird_animation.png')
-
-    def update(self):
-        pass
+        self.state_machine = StateMachine()
 
     def draw(self):
-        pass
-
-    def handle_events(self):
-        pass
+        self.state_machine.draw()
