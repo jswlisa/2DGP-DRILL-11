@@ -34,8 +34,16 @@ class Fly:
             self.bird.frame = 0
             self.bird.row = 2
 
+        if self.bird.x >= 1600:
+            self.bird.dir = self.bird.face_dir = -1
+        elif self.bird.x <= 0:
+            self.bird.dir = self.bird.face_dir = 1
+
     def draw(self):
-        self.bird.image.clip_draw(int(self.bird.frame) * 182, 168 * self.bird.row, 182, 168, self.bird.x, self.bird.y, 100, 100)
+        if self.bird.face_dir == 1:
+            self.bird.image.clip_draw(int(self.bird.frame) * 182, 168 * self.bird.row, 182, 168, self.bird.x, self.bird.y, 100, 100)
+        else:
+            self.bird.image.clip_composite_draw(int(self.bird.frame) * 182, 168 * self.bird.row, 182, 168, 0, 'h', self.bird.x, self.bird.y, 100, 100)
 
 
 
