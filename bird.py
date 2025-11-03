@@ -3,7 +3,7 @@ from state_machine import StateMachine
 import game_framework
 
 #Bird Action Speed
-TIME_PER_ACTION = 0.8
+TIME_PER_ACTION = 0.4
 ACTION_PER_TIME = 1.0 / TIME_PER_ACTION
 FRAMES_PER_ACTION = 8
 
